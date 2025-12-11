@@ -1,0 +1,90 @@
+reactNativeAppGit
+
+https://github.com/bhuneshwar197/reactNativeAppGit
+
+https://www.youtube.com/watch?v=f8Z9JyB2EIE&t=10939s
+
+git clone https://github.com/bhuneshwar197/reactNativeAppGit.git
+
+bhunesh-branch1
+
+
+appWrite: -
+
+Bhuneshwar Kumar
+bhuneshwar397@gmail.com
+p123456789K@
+
+jsn_rn_movie_app : 692c6ce40034315d85e9
+
+
+npx create-expo-app@latest ./
+
+npx expo start
+
+npx create-expo-app myApp
+
+https://www.youtube.com/watch?v=M3uWrcYcZdE&t=162s
+
+
+npx create-expo-app satya-app --template blank
+
+
+
+Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))
+
+
+Preparing "Install Android Emulator v.36.3.10".
+Downloading https://dl.google.com/android/repository/emulator-windows_x64-14472402.zip
+"Install Android Emulator v.36.3.10" ready.
+Installing Android Emulator in C:\Users\Sakshi\AppData\Local\Android\Sdk\emulator 
+"Install Android Emulator v.36.3.10" complete.
+"Install Android Emulator v.36.3.10" finished.
+Preparing "Install Google Play Intel x86_64 Atom System Image API 36.1 (revision 3)".
+Downloading https://dl.google.com/android/repository/sys-img/google_apis_playstore/x86_64-36.1_r03.zip
+
+ 
+https://www.youtube.com/watch?v=fLIl6jypzkI&t=312s    ( Build a Full Stack Mobile App with React Native & Expo - React Native Tutorial )
+
+
+FULLSTACK-RECIPE-APP
+
+
+npm init -y
+
+
+npm install express@5.1.0 @neondatabase/serverless@1.0.0 cors@2.8.5 dotenv@16.5.0 drizzle-orm@0.44.2 cron@4.3.0
+
+npm i nodemon@3.1.10 -D
+
+npm install -D drizzle-kit@0.31.1
+
+recipe-app-yt
+
+npx neonctl@latest init
+
+
+
+ https://oauth2.neon.tech/oauth2/auth?scope=openid+offline+offline_access+urn%3Aneoncloud%3Aprojects%3Acreate+urn%3Aneoncloud%3Aprojects%3Aread+urn%3Aneoncloud%3Aprojects%3Aupdate+urn%3Aneoncloud%3Aprojects%3Adelete+urn%3Aneoncloud%3Aorgs%3Acreate+urn%3Aneoncloud%3Aorgs%3Aread+urn%3Aneoncloud%3Aorgs%3Aupdate+urn%3Aneoncloud%3Aorgs%3Adelete+urn%3Aneoncloud%3Aorgs%3Apermission&state=P3bn6TF9C7aCYcwLAAuRhtYneXnJAWSs02O7HNEEzxI&code_challenge=krp8lKU-Se782trW3LT_Qdv1aqHErwouFcPvw8uJK9E&code_challenge_method=S256&redirect_uri=http%3A%2F%2F127.0.0.1%3A65304%2Fcallback&client_id=neonctl&response_type=code
+
+
+
+  Authenticating...┌───────────────┬─────────────────────────┬────────────┬────────────────┐
+│ Login         │ Email                   │ Name       │ Projects Limit │
+├───────────────┼─────────────────────────┼────────────┼────────────────┤
+│ bhuneshwar397 │ bhuneshwar397@gmail.com │ BHUNESHWAR │ 0              │
+└───────────────┴─────────────────────────┴────────────┴────────────────┘
+
+
+
+
+
+
+
+
+
+
+
+
+
+
